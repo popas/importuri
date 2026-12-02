@@ -447,6 +447,7 @@ Just Cavalli:479
 Zeblaze:480
 Xfact:481
 Alfex:482
+Hanowa:483
 ```
 
 Last updated: 2026-09-22. REMOVED `Alt brand`(239) from the map: it is never a stored
