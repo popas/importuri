@@ -448,6 +448,7 @@ Zeblaze:480
 Xfact:481
 Alfex:482
 Hanowa:483
+James McCabe:484
 ```
 
 Last updated: 2026-09-22. REMOVED `Alt brand`(239) from the map: it is never a stored
