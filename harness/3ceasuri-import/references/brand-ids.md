@@ -466,6 +466,7 @@ Binbond:498
 Paul Mcneal:499
 Alias Kim:500
 French Connection:501
+KKTICK:502
 ```
 
 Last updated: 2026-09-22. REMOVED `Alt brand`(239) from the map: it is never a stored
