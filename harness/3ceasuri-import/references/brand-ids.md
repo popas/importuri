@@ -460,6 +460,7 @@ WiX:492
 Precious Duke:493
 LikeSmart:494
 Tiffany & Co.:495
+Madison:496
 ```
 
 Last updated: 2026-09-22. REMOVED `Alt brand`(239) from the map: it is never a stored
