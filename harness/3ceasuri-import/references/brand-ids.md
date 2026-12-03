@@ -454,6 +454,7 @@ Pulsar:486
 Ben Sherman:487
 Jieger:488
 NTH:489
+Skyline:490
 ```
 
 Last updated: 2026-09-22. REMOVED `Alt brand`(239) from the map: it is never a stored
